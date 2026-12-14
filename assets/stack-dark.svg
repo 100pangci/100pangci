@@ -1,33 +1,67 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="492" viewBox="0 0 960 492" font-family="system-ui, sans-serif" role="img"><title>Tools and languages</title>
-<rect width="960" height="492" rx="16" fill="#171b31"/>
-<text x="36" y="37" text-anchor="start" font-size="15" fill="#ffacc6" font-weight="700" >02　/　道具箱</text>
-<text x="924" y="37" text-anchor="end" font-size="15" fill="#c9c6dc" font-weight="600" letter-spacing="2">TOOLBOX</text>
-<text x="36" y="83" text-anchor="start" font-size="32" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Tools of the trade.</text>
-<style>.eyes{animation:blink 6s infinite;transform-origin:0 0}@keyframes blink{0%,48%,52%,100%{transform:scaleY(1)}50%{transform:scaleY(.08)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
-<g transform="translate(882 87)"><path fill="#c9c6dc" d="M-19 18Q-28 16-32 6Q-37-4-42 2Q-39-10-30-3Q-27 2-23 4Q-24-9-15-13L-14-23L-6-16Q1-18 7-16L15-23L16-10Q23-2 17 7L20 18Z"/>
-<g class="eyes" fill="#171b31"><ellipse cx="-7" rx="1.8" ry="3"/><ellipse cx="7" rx="1.8" ry="3"/></g><path d="M-2 3h4L0 6Z" fill="#171b31"/></g><path d="M36 105H924" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<g transform="translate(36 123) scale(.9)"><path d="M1 3h23v18H1ZM6 8l4 4-4 4m7 0h6" fill="none" stroke="#92dbcc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</g><text x="74" y="141" text-anchor="start" font-size="19" fill="#92dbcc" font-weight="650" >Systems</text>
-<text x="253" y="141" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Linux / Fedora / systemd / SELinux / Podman / XFS</text>
-<path d="M36 164H924" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<g transform="translate(36 182) scale(.9)"><path d="M7 6L1 12l6 6M18 6l6 6-6 6M15 2l-5 20" fill="none" stroke="#ffacc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</g><text x="74" y="200" text-anchor="start" font-size="19" fill="#ffacc6" font-weight="650" >Languages</text>
-<text x="253" y="200" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Rust / Kotlin / Python / Go / Java / C / C++ / C#</text>
-<text x="253" y="226" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >JavaScript / TypeScript / Shell / PowerShell / Lua / Batch</text>
-<path d="M36 249H924" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<g transform="translate(36 267) scale(.9)"><path d="M1 3h23v18H1ZM1 9h23M9 9v12" fill="none" stroke="#9ec7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</g><text x="74" y="285" text-anchor="start" font-size="19" fill="#9ec7ff" font-weight="650" >Applications</text>
-<text x="253" y="285" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Android / KMP / Tauri / Vue / Web / HTML / CSS</text>
-<path d="M36 308H924" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<g transform="translate(36 326) scale(.9)"><path d="M12 2l11 18H1ZM12 2v13L1 20M12 15l11 5" fill="none" stroke="#92dbcc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</g><text x="74" y="344" text-anchor="start" font-size="19" fill="#92dbcc" font-weight="650" >Networking</text>
-<text x="253" y="344" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >TCP/IP / OpenWrt / ZeroTier / Overlay networks</text>
-<path d="M36 367H924" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<g transform="translate(36 385) scale(.9)"><path d="M12 1L1 7v12l11 5 11-5V7ZM1 7l11 6 11-6M12 13v11M6 4l11 6" fill="none" stroke="#ffacc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</g><text x="74" y="403" text-anchor="start" font-size="19" fill="#ffacc6" font-weight="650" >Delivery</text>
-<text x="253" y="403" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Git / GitHub Actions / OCI containers / CLI / Automation</text>
-<path d="M36 426H924" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<g transform="translate(36 444) scale(.9)"><path d="M11 2Q11 12 1 13Q11 13 11 23Q12 13 21 13Q11 12 11 2ZM20 1v6M17 4h6" fill="none" stroke="#9ec7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
-</g><text x="74" y="462" text-anchor="start" font-size="19" fill="#9ec7ff" font-weight="650" >AI workflow</text>
-<text x="253" y="462" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Reasoning models / Coding agents / Review / Validation</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="596" viewBox="0 0 960 596" font-family="system-ui, sans-serif" role="img"><title>Tools and languages</title>
+<rect width="960" height="596" rx="16" fill="#171b31"/>
+<style>.led{animation:lit 2s steps(2) infinite}.steam{animation:rise 3s ease-in-out infinite alternate}.eyes{animation:blink 5s infinite}@keyframes lit{50%{opacity:.15}}@keyframes rise{to{transform:translateY(-7px);opacity:.2}}@keyframes blink{0%,52%,56%,100%{transform:scaleY(1)}54%{transform:scaleY(.08)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><rect x="36" y="19" width="37" height="25" rx="6" fill="#ffacc6"/><text x="54" y="37" text-anchor="middle" font-size="15" fill="#171b31" font-weight="750" >02</text>
+<text x="84" y="37" text-anchor="start" font-size="16" fill="#fff3eb" font-weight="650" >道具箱</text>
+<text x="443" y="37" text-anchor="end" font-size="14" fill="#fff3eb" font-weight="650" letter-spacing="1.7">100P  /  HOME LAB</text>
+<text x="36" y="89" text-anchor="start" font-size="38" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Tools of the trade.</text>
+<text x="36" y="132" text-anchor="start" font-size="19" fill="#c9c6dc" font-weight="500" >Fedora · rootless Podman · SELinux</text>
+<text x="36" y="165" text-anchor="start" font-size="18" fill="#92dbcc" font-weight="500" font-family="monospace">$ systemctl --user status</text>
+<rect x="315" y="150" width="10" height="18" rx="0" fill="#92dbcc" class="led"/><g transform="translate(485 26) scale(0.98)"><defs><linearGradient id="window" x2="0" y2="1"><stop offset="0.0" stop-color="#202347"/><stop offset="0.5" stop-color="#5c508d"/><stop offset="1.0" stop-color="#f597ac"/></linearGradient></defs><rect x="85" y="1" width="310" height="134" rx="8" fill="#3e405c"/><rect x="91" y="7" width="298" height="121" rx="4" fill="url(#window)"/><circle cx="327" cy="42" r="22" fill="#ffe5af"/><rect x="91" y="78" width="16" height="50" rx="0" fill="#36355c"/><path d="M96 84v43" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<rect x="108" y="85" width="16" height="43" rx="0" fill="#36355c"/><path d="M113 91v36" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<rect x="125" y="77" width="16" height="51" rx="0" fill="#36355c"/><path d="M130 83v44" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<rect x="142" y="73" width="16" height="55" rx="0" fill="#36355c"/><path d="M147 79v48" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<rect x="159" y="94" width="16" height="34" rx="0" fill="#36355c"/><path d="M164 100v27" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<rect x="176" y="68" width="16" height="60" rx="0" fill="#36355c"/><path d="M181 74v53" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<rect x="193" y="69" width="16" height="59" rx="0" fill="#36355c"/><path d="M198 75v52" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<rect x="210" y="90" width="16" height="38" rx="0" fill="#36355c"/><path d="M215 96v31" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<rect x="227" y="80" width="16" height="48" rx="0" fill="#36355c"/><path d="M232 86v41" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<rect x="244" y="97" width="16" height="31" rx="0" fill="#36355c"/><path d="M249 103v24" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<rect x="261" y="93" width="16" height="35" rx="0" fill="#36355c"/><path d="M266 99v28" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<rect x="278" y="80" width="16" height="48" rx="0" fill="#36355c"/><path d="M283 86v41" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<rect x="295" y="102" width="16" height="26" rx="0" fill="#36355c"/><path d="M300 108v19" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<rect x="312" y="68" width="16" height="60" rx="0" fill="#36355c"/><path d="M317 74v53" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<rect x="329" y="89" width="16" height="39" rx="0" fill="#36355c"/><path d="M334 95v32" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<rect x="346" y="81" width="16" height="47" rx="0" fill="#36355c"/><path d="M351 87v40" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<rect x="363" y="90" width="16" height="38" rx="0" fill="#36355c"/><path d="M368 96v31" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="2 6"/>
+<path d="M239 6v124M90 54h300" fill="none" stroke="#3e405c" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="6" y="151" width="459" height="10" rx="4" fill="#805468"/><rect x="18" y="161" width="435" height="5" rx="0" fill="#36355c"/><path d="M20 6Q199 92 450 6" fill="none" stroke="#c9c6dc" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="37" cy="18" r="10" fill="#ffc586" opacity=".18"/><circle cx="37" cy="18" r="4.2" fill="#ffe5af"/><circle cx="82" cy="32" r="10" fill="#ffc586" opacity=".18"/><circle cx="82" cy="32" r="4.2" fill="#ffe5af"/><circle cx="127" cy="43" r="10" fill="#ffc586" opacity=".18"/><circle cx="127" cy="43" r="4.2" fill="#ffe5af"/><circle cx="172" cy="50" r="10" fill="#ffc586" opacity=".18"/><circle cx="172" cy="50" r="4.2" fill="#ffe5af"/><circle cx="217" cy="54" r="10" fill="#ffc586" opacity=".18"/><circle cx="217" cy="54" r="4.2" fill="#ffe5af"/><circle cx="262" cy="53" r="10" fill="#ffc586" opacity=".18"/><circle cx="262" cy="53" r="4.2" fill="#ffe5af"/><circle cx="307" cy="49" r="10" fill="#ffc586" opacity=".18"/><circle cx="307" cy="49" r="4.2" fill="#ffe5af"/><circle cx="352" cy="41" r="10" fill="#ffc586" opacity=".18"/><circle cx="352" cy="41" r="4.2" fill="#ffe5af"/><circle cx="397" cy="30" r="10" fill="#ffc586" opacity=".18"/><circle cx="397" cy="30" r="4.2" fill="#ffe5af"/><rect x="28" y="66" width="79" height="85" rx="7" fill="#36355c"/><rect x="32" y="70" width="69" height="76" rx="5" fill="#222340"/><text x="66" y="88" text-anchor="middle" font-size="13" fill="#ffe5af" font-weight="700" letter-spacing="3">NAS</text>
+<rect x="39" y="94" width="55" height="12" rx="2" fill="#51577b"/><path d="M44 100h24" fill="none" stroke="#222340" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="86" cy="100" r="2.4" fill="#80f3ce" class="led" style="animation-delay:-0.0s"/><rect x="39" y="110" width="55" height="12" rx="2" fill="#51577b"/><path d="M44 116h24" fill="none" stroke="#222340" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="86" cy="116" r="2.4" fill="#80f3ce" class="led" style="animation-delay:-0.45s"/><rect x="39" y="126" width="55" height="12" rx="2" fill="#51577b"/><path d="M44 132h24" fill="none" stroke="#222340" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="86" cy="132" r="2.4" fill="#80f3ce" class="led" style="animation-delay:-0.9s"/><rect x="122" y="62" width="149" height="82" rx="6" fill="#222340"/><rect x="127" y="67" width="139" height="71" rx="4" fill="#11162d"/><circle cx="136" cy="75" r="2.3" fill="#ec6380"/><circle cx="144" cy="75" r="2.3" fill="#ffe5af"/><circle cx="152" cy="75" r="2.3" fill="#7bdaba"/><text x="136" y="96" text-anchor="start" font-size="13" fill="#92ebcd" font-weight="600" font-family="monospace">$ podman ps</text>
+<path d="M137 106h12m6 0h74" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M137 115h12m6 0h105" fill="none" stroke="#bba7f9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M137 124h12m6 0h63" fill="none" stroke="#81bfed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M122 143H271L284 149V152H109V149Z" fill="#a7a5c9"/><rect x="180" y="145" width="35" height="3" rx="1" fill="#36355c"/><rect x="292" y="126" width="30" height="25" rx="5" fill="#ec6380"/><path d="M321 130q17 0 10 11l-10 2" fill="none" stroke="#ec6380" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M294 127h26" fill="none" stroke="#ffe5af" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="steam"><path d="M301 120q-7-6 0-13t0-12m10 24q-6-4 0-9t0-9" fill="none" stroke="#fff1db" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g><rect x="355" y="140" width="96" height="11" rx="2" fill="#dd8b90"/><rect x="359" y="142" width="92" height="6" rx="0" fill="#ffe5af"/><rect x="348" y="130" width="94" height="10" rx="2" fill="#639a95"/><rect x="352" y="132" width="90" height="5" rx="0" fill="#ffe5af"/><g transform="translate(408 112) scale(1)"><path d="M-28 18Q-52 21-55 0Q-56-7-49-4Q-43 9-33 4Q-31-9-13-10L-12-24L-1-16Q7-18 15-15L25-22L26-5Q35 7 24 18Z" fill="#ffe3bd"/><path d="M-11-23L0-16L-12-10ZM25-22L15-15L26-8ZM-33 4Q-27-10-13-10Q-6 9-33 4" fill="#da916c"/><path d="M-1 3h6l-3 3Z" fill="#ec6380"/><g class="eyes"><circle cx="-5" cy="0" r="2" fill="#222340"/><circle cx="13" cy="0" r="2" fill="#222340"/></g><path d="M-14 3l-9-1m9 4-8 2m42-5 10-1m-10 4 9 2" fill="none" stroke="#222340" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g>
+<path d="M36 209H924" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(36 227) scale(.9)"><path d="M1 3h23v18H1ZM6 8l4 4-4 4m7 0h6" fill="none" stroke="#92dbcc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="74" y="245" text-anchor="start" font-size="19" fill="#92dbcc" font-weight="650" >Systems</text>
+<text x="253" y="245" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Linux / Fedora / systemd / SELinux / Podman / XFS</text>
+<path d="M36 268H924" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(36 286) scale(.9)"><path d="M7 6L1 12l6 6M18 6l6 6-6 6M15 2l-5 20" fill="none" stroke="#ffacc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="74" y="304" text-anchor="start" font-size="19" fill="#ffacc6" font-weight="650" >Languages</text>
+<text x="253" y="304" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Rust / Kotlin / Python / Go / Java / C / C++ / C#</text>
+<text x="253" y="330" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >JavaScript / TypeScript / Shell / PowerShell / Lua / Batch</text>
+<path d="M36 353H924" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(36 371) scale(.9)"><path d="M1 3h23v18H1ZM1 9h23M9 9v12" fill="none" stroke="#9ec7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="74" y="389" text-anchor="start" font-size="19" fill="#9ec7ff" font-weight="650" >Applications</text>
+<text x="253" y="389" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Android / KMP / Tauri / Vue / Web / HTML / CSS</text>
+<path d="M36 412H924" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(36 430) scale(.9)"><path d="M12 2l11 18H1ZM12 2v13L1 20M12 15l11 5" fill="none" stroke="#92dbcc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="74" y="448" text-anchor="start" font-size="19" fill="#92dbcc" font-weight="650" >Networking</text>
+<text x="253" y="448" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >TCP/IP / OpenWrt / ZeroTier / Overlay networks</text>
+<path d="M36 471H924" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(36 489) scale(.9)"><path d="M12 1L1 7v12l11 5 11-5V7ZM1 7l11 6 11-6M12 13v11M6 4l11 6" fill="none" stroke="#ffacc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="74" y="507" text-anchor="start" font-size="19" fill="#ffacc6" font-weight="650" >Delivery</text>
+<text x="253" y="507" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Git / GitHub Actions / OCI containers / CLI / Automation</text>
+<path d="M36 530H924" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(36 548) scale(.9)"><path d="M11 2Q11 12 1 13Q11 13 11 23Q12 13 21 13Q11 12 11 2ZM20 1v6M17 4h6" fill="none" stroke="#9ec7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="74" y="566" text-anchor="start" font-size="19" fill="#9ec7ff" font-weight="650" >AI workflow</text>
+<text x="253" y="566" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Reasoning models / Coding agents / Review / Validation</text>
 </svg>

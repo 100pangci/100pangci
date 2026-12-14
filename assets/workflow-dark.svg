@@ -1,31 +1,98 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="324" viewBox="0 0 960 324" font-family="system-ui, sans-serif" role="img"><title>Engineering workflow</title>
-<rect width="960" height="324" rx="16" fill="#171b31"/>
-<text x="36" y="37" text-anchor="start" font-size="15" fill="#ffacc6" font-weight="700" >01　/　仕事の流れ</text>
-<text x="924" y="37" text-anchor="end" font-size="15" fill="#c9c6dc" font-weight="600" letter-spacing="2">WORKFLOW</text>
-<text x="36" y="83" text-anchor="start" font-size="34" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Human-directed. AI-accelerated.</text>
-<style>.train{animation:ride 16s linear infinite;animation-delay:-8s}
-@keyframes ride{from{transform:translateX(-600px)}to{transform:translateX(600px)}}
-@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><path d="M0 133H960" fill="none" stroke="#ffacc6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-<path d="M0 139H960" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<g class="train">
-<g transform="translate(413 113)">
-<g transform="translate(0)"><rect y="2" width="44" height="15" rx="4" fill="#fff3eb"/><path d="M2 14h40" stroke="#d64269" stroke-width="2"/><path d="M4 8h36" stroke="#171b31" stroke-width="6" stroke-dasharray="6 2"/><path d="M6 18h6m20 0h6" stroke="#c9c6dc" stroke-width="3"/></g>
-<g transform="translate(45)"><rect y="2" width="44" height="15" rx="4" fill="#fff3eb"/><path d="M2 14h40" stroke="#d64269" stroke-width="2"/><path d="M4 8h36" stroke="#171b31" stroke-width="6" stroke-dasharray="6 2"/><path d="M6 18h6m20 0h6" stroke="#c9c6dc" stroke-width="3"/></g>
-<g transform="translate(90)"><rect y="2" width="44" height="15" rx="4" fill="#fff3eb"/><path d="M2 14h40" stroke="#d64269" stroke-width="2"/><path d="M4 8h36" stroke="#171b31" stroke-width="6" stroke-dasharray="6 2"/><path d="M6 18h6m20 0h6" stroke="#c9c6dc" stroke-width="3"/></g></g></g><circle cx="120" cy="134" r="7" stroke="#ffacc6" stroke-width="3" fill="#171b31"/><text x="120" y="173" text-anchor="middle" font-size="16" fill="#9ec7ff" font-weight="600" >設計</text>
-<text x="120" y="201" text-anchor="middle" font-size="24" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Reason</text>
-<text x="120" y="228" text-anchor="middle" font-size="17" fill="#c9c6dc" font-weight="400" >Define architecture</text>
-<circle cx="360" cy="134" r="7" stroke="#ffacc6" stroke-width="3" fill="#171b31"/><text x="360" y="173" text-anchor="middle" font-size="16" fill="#9ec7ff" font-weight="600" >実装</text>
-<text x="360" y="201" text-anchor="middle" font-size="24" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Execute</text>
-<text x="360" y="228" text-anchor="middle" font-size="17" fill="#c9c6dc" font-weight="400" >Delegate precisely</text>
-<circle cx="600" cy="134" r="7" stroke="#ffacc6" stroke-width="3" fill="#171b31"/><text x="600" y="173" text-anchor="middle" font-size="16" fill="#9ec7ff" font-weight="600" >確認</text>
-<text x="600" y="201" text-anchor="middle" font-size="24" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Review</text>
-<text x="600" y="228" text-anchor="middle" font-size="17" fill="#c9c6dc" font-weight="400" >Inspect the changes</text>
-<circle cx="840" cy="134" r="7" stroke="#ffacc6" stroke-width="3" fill="#171b31"/><text x="840" y="173" text-anchor="middle" font-size="16" fill="#9ec7ff" font-weight="600" >検証</text>
-<text x="840" y="201" text-anchor="middle" font-size="24" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Validate</text>
-<text x="840" y="228" text-anchor="middle" font-size="17" fill="#c9c6dc" font-weight="400" >Test against reality</text>
-<path d="M36 264H924" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="120" y="300" text-anchor="middle" font-size="17" fill="#ffacc6" font-weight="600" >Simple</text>
-<text x="360" y="300" text-anchor="middle" font-size="17" fill="#ffacc6" font-weight="600" >Open</text>
-<text x="600" y="300" text-anchor="middle" font-size="17" fill="#ffacc6" font-weight="600" >Reliable</text>
-<text x="840" y="300" text-anchor="middle" font-size="17" fill="#ffacc6" font-weight="600" >Durable</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="424" viewBox="0 0 960 424" font-family="system-ui, sans-serif" role="img"><title>My development loop, aboard the 100P line</title>
+<rect width="960" height="424" rx="16" fill="#171b31"/>
+<defs><linearGradient id="sky" x2="0" y2="1"><stop offset="0.0" stop-color="#202347"/><stop offset="0.5" stop-color="#5c508d"/><stop offset="1.0" stop-color="#f597ac"/></linearGradient><clipPath id="crop"><rect width="960" height="196" rx="16"/></clipPath></defs><g clip-path="url(#crop)"><rect x="0" y="0" width="960" height="196" rx="0" fill="url(#sky)"/><style>.train{animation:ride 22s linear -11s infinite}@keyframes ride{from{transform:translateX(-673px)}to{transform:translateX(673px)}}.signal{animation:flash 3s ease-in-out infinite alternate}@keyframes flash{to{opacity:.45}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><circle cx="149" cy="58" r="0.8" fill="#ffe5af"/><circle cx="465" cy="98" r="0.8" fill="#ffe5af"/><circle cx="178" cy="90" r="0.8" fill="#ffe5af"/><circle cx="402" cy="93" r="0.8" fill="#ffe5af"/><circle cx="358" cy="55" r="0.8" fill="#ffe5af"/><circle cx="519" cy="102" r="0.8" fill="#ffe5af"/><circle cx="112" cy="68" r="0.8" fill="#ffe5af"/><circle cx="124" cy="10" r="0.8" fill="#ffe5af"/><circle cx="754" cy="58" r="0.8" fill="#ffe5af"/><circle cx="269" cy="6" r="0.8" fill="#ffe5af"/><circle cx="674" cy="82" r="0.8" fill="#ffe5af"/><circle cx="209" cy="42" r="0.8" fill="#ffe5af"/><circle cx="235" cy="39" r="0.8" fill="#ffe5af"/><circle cx="859" cy="98" r="0.8" fill="#ffe5af"/><circle cx="208" cy="22" r="0.8" fill="#ffe5af"/><circle cx="144" cy="24" r="0.8" fill="#ffe5af"/><circle cx="914" cy="44" r="0.8" fill="#ffe5af"/><circle cx="378" cy="80" r="0.8" fill="#ffe5af"/><circle cx="419" cy="106" r="0.8" fill="#ffe5af"/><circle cx="215" cy="51" r="0.8" fill="#ffe5af"/><circle cx="472" cy="71" r="0.8" fill="#ffe5af"/><circle cx="282" cy="101" r="0.8" fill="#ffe5af"/><circle cx="837" cy="48" r="0.8" fill="#ffe5af"/><circle cx="164" cy="109" r="0.8" fill="#ffe5af"/><circle cx="664" cy="81" r="0.8" fill="#ffe5af"/><circle cx="127" cy="23" r="0.8" fill="#ffe5af"/><circle cx="5" cy="77" r="0.8" fill="#ffe5af"/><circle cx="405" cy="18" r="0.8" fill="#ffe5af"/><circle cx="792" cy="108" r="0.8" fill="#ffe5af"/><circle cx="579" cy="20" r="0.8" fill="#ffe5af"/><circle cx="197" cy="21" r="0.8" fill="#ffe5af"/><circle cx="861" cy="3" r="0.8" fill="#ffe5af"/><circle cx="935" cy="85" r="0.8" fill="#ffe5af"/><circle cx="242" cy="57" r="0.8" fill="#ffe5af"/><circle cx="818" cy="81" r="0.8" fill="#ffe5af"/><circle cx="944" cy="49" r="0.8" fill="#ffe5af"/><circle cx="129" cy="79" r="0.8" fill="#ffe5af"/><circle cx="567" cy="96" r="0.8" fill="#ffe5af"/><circle cx="53" cy="77" r="0.8" fill="#ffe5af"/><circle cx="253" cy="91" r="0.8" fill="#ffe5af"/><circle cx="633" cy="99" r="0.8" fill="#ffe5af"/><circle cx="950" cy="64" r="0.8" fill="#ffe5af"/><circle cx="731" cy="37" r="0.8" fill="#ffe5af"/><circle cx="706" cy="75" r="0.8" fill="#ffe5af"/><circle cx="346" cy="67" r="0.8" fill="#ffe5af"/><circle cx="698" cy="43" r="0.8" fill="#ffe5af"/><circle cx="555" cy="109" r="0.8" fill="#ffe5af"/><circle cx="371" cy="61" r="0.8" fill="#ffe5af"/><circle cx="411" cy="97" r="0.8" fill="#ffe5af"/><circle cx="63" cy="104" r="0.8" fill="#ffe5af"/><circle cx="844" cy="81" r="36" fill="#ffecce"/><g transform="translate(548 0) scale(1)"><path d="M-100 179L91 138L146 115L193 89L217 89L275 124L319 136L450 171V190H-100Z" fill="#60538a"/><path d="M150 113L193 89H217L262 117L236 108L240 114L211 102L203 112L192 104L175 111L177 106Z" fill="#fff2e1"/></g>
+<path d="M0 190V127l19-8  20 8V190Z" fill="#60538a"/><path d="M6 134h27" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M39 190V144l23-8  24 8V190Z" fill="#60538a"/><path d="M45 151h35" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M86 190V132l17-8  18 8V190Z" fill="#60538a"/><path d="M92 139h23" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M121 190V151l23-8  24 8V190Z" fill="#60538a"/><path d="M127 158h35" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M168 190V148l26-8  26 8V190Z" fill="#60538a"/><path d="M174 155h40" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M220 190V149l25-8  26 8V190Z" fill="#60538a"/><path d="M226 156h39" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M271 190V152l28-8  29 8V190Z" fill="#60538a"/><path d="M277 159h45" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M328 190V132l14-8  15 8V190Z" fill="#60538a"/><path d="M334 139h17" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M357 190V125l31-8  32 8V190Z" fill="#60538a"/><path d="M363 132h51" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M420 190V142l20-8  20 8V190Z" fill="#60538a"/><path d="M426 149h28" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M460 190V129l11-8  12 8V190Z" fill="#60538a"/><path d="M466 136h11" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M483 190V148l18-8  19 8V190Z" fill="#60538a"/><path d="M489 155h25" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M520 190V146l32-8  32 8V190Z" fill="#60538a"/><path d="M526 153h52" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M584 190V127l11-8  12 8V190Z" fill="#60538a"/><path d="M590 134h11" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M607 190V149l29-8  29 8V190Z" fill="#60538a"/><path d="M613 156h46" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M665 190V152l17-8  17 8V190Z" fill="#60538a"/><path d="M671 159h22" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M699 190V152l19-8  20 8V190Z" fill="#60538a"/><path d="M705 159h27" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M738 190V140l29-8  30 8V190Z" fill="#60538a"/><path d="M744 147h47" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M797 190V130l30-8  31 8V190Z" fill="#60538a"/><path d="M803 137h49" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M858 190V149l28-8  28 8V190Z" fill="#60538a"/><path d="M864 156h44" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M914 190V135l20-8  21 8V190Z" fill="#60538a"/><path d="M920 142h29" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M955 190V138l10-8  10 8V190Z" fill="#60538a"/><path d="M961 145h8" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M0 190V163l13-8  14 8V190Z" fill="#36355c"/><path d="M6 170h15" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M27 190V156l16-8  16 8V190Z" fill="#36355c"/><path d="M33 163h20" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M59 190V167l26-8  27 8V190Z" fill="#36355c"/><path d="M65 174h41" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M112 190V144l29-8  29 8V190Z" fill="#36355c"/><path d="M118 151h46" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M170 190V147l11-8  11 8V190Z" fill="#36355c"/><path d="M176 154h10" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M192 190V153l13-8  13 8V190Z" fill="#36355c"/><path d="M198 160h14" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M218 190V153l31-8  32 8V190Z" fill="#36355c"/><path d="M224 160h51" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M281 190V163l14-8  15 8V190Z" fill="#36355c"/><path d="M287 170h17" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M310 190V160l31-8  31 8V190Z" fill="#36355c"/><path d="M316 167h50" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M372 190V161l25-8  25 8V190Z" fill="#36355c"/><path d="M378 168h38" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M422 190V170l27-8  27 8V190Z" fill="#36355c"/><path d="M428 177h42" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M476 190V142l32-8  32 8V190Z" fill="#36355c"/><path d="M482 149h52" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M540 190V155l15-8  15 8V190Z" fill="#36355c"/><path d="M546 162h18" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M570 190V142l25-8  25 8V190Z" fill="#36355c"/><path d="M576 149h38" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M620 190V168l11-8  12 8V190Z" fill="#36355c"/><path d="M626 175h11" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M643 190V147l17-8  18 8V190Z" fill="#36355c"/><path d="M649 154h23" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M678 190V146l13-8  13 8V190Z" fill="#36355c"/><path d="M684 153h14" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M704 190V142l14-8  14 8V190Z" fill="#36355c"/><path d="M710 149h16" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M732 190V147l30-8  31 8V190Z" fill="#36355c"/><path d="M738 154h49" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M793 190V143l13-8  14 8V190Z" fill="#36355c"/><path d="M799 150h15" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M820 190V149l12-8  12 8V190Z" fill="#36355c"/><path d="M826 156h12" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M844 190V163l22-8  23 8V190Z" fill="#36355c"/><path d="M850 170h33" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M889 190V142l27-8  27 8V190Z" fill="#36355c"/><path d="M895 149h42" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<path d="M943 190V154l25-8  25 8V190Z" fill="#36355c"/><path d="M949 161h38" fill="none" stroke="#ffe5af" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<rect x="36" y="19" width="37" height="25" rx="6" fill="#ffacc6"/><text x="54" y="37" text-anchor="middle" font-size="15" fill="#171b31" font-weight="750" >01</text>
+<text x="84" y="37" text-anchor="start" font-size="16" fill="#fff3eb" font-weight="650" >仕事の流れ</text>
+<text x="924" y="37" text-anchor="end" font-size="14" fill="#fff3eb" font-weight="650" letter-spacing="1.7">100P  /  LOOP LINE</text>
+<text x="36" y="87" text-anchor="start" font-size="35" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Human-directed. AI-accelerated.</text>
+<rect x="0" y="181" width="960" height="15" rx="0" fill="#222340"/><path d="M0 185H960" fill="none" stroke="#f597ac" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="train"><g transform="translate(290 147) scale(1)"><g transform="translate(0 0) scale(1)"><rect x="0" y="0" width="93" height="30" rx="5" fill="#f8e5ce"/><rect x="0" y="19" width="93" height="6" rx="0" fill="#ec6380"/><rect x="3" y="5" width="87" height="12" rx="2" fill="#222340"/><path d="M6 11h81" fill="none" stroke="#ffe5af" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 3"/>
+<path d="M15 3v24M27 3v24M66 3v24M78 3v24" fill="none" stroke="#36355c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 31h12M71 31h12" fill="none" stroke="#222340" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="21" y="-3" width="52" height="3" rx="0" fill="#36355c"/></g>
+<g transform="translate(96 0) scale(1)"><rect x="0" y="0" width="93" height="30" rx="5" fill="#f8e5ce"/><rect x="0" y="19" width="93" height="6" rx="0" fill="#ec6380"/><rect x="3" y="5" width="87" height="12" rx="2" fill="#222340"/><path d="M6 11h81" fill="none" stroke="#ffe5af" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 3"/>
+<path d="M15 3v24M27 3v24M66 3v24M78 3v24" fill="none" stroke="#36355c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 31h12M71 31h12" fill="none" stroke="#222340" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="21" y="-3" width="52" height="3" rx="0" fill="#36355c"/></g>
+<g transform="translate(192 0) scale(1)"><rect x="0" y="0" width="93" height="30" rx="5" fill="#f8e5ce"/><rect x="0" y="19" width="93" height="6" rx="0" fill="#ec6380"/><rect x="3" y="5" width="87" height="12" rx="2" fill="#222340"/><path d="M6 11h81" fill="none" stroke="#ffe5af" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 3"/>
+<path d="M15 3v24M27 3v24M66 3v24M78 3v24" fill="none" stroke="#36355c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 31h12M71 31h12" fill="none" stroke="#222340" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="21" y="-3" width="52" height="3" rx="0" fill="#36355c"/></g>
+<g transform="translate(288 0) scale(1)"><rect x="0" y="0" width="93" height="30" rx="5" fill="#f8e5ce"/><rect x="0" y="19" width="93" height="6" rx="0" fill="#ec6380"/><rect x="3" y="5" width="87" height="12" rx="2" fill="#222340"/><path d="M6 11h81" fill="none" stroke="#ffe5af" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="8 3"/>
+<path d="M15 3v24M27 3v24M66 3v24M78 3v24" fill="none" stroke="#36355c" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M10 31h12M71 31h12" fill="none" stroke="#222340" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="21" y="-3" width="52" height="3" rx="0" fill="#36355c"/></g>
+<circle cx="380" cy="22" r="3" fill="#ffe5af"/><path d="M113 -3l12-8-12-7h23M305 -3l12-8-12-7h23" fill="none" stroke="#222340" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+</g><path d="M0 129H960" fill="none" stroke="#222340" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M32 183v-78m-15 12h30m-15 15l14-15" fill="none" stroke="#222340" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="25" y="112" width="14" height="28" rx="6" fill="#222340"/><circle cx="32" cy="119" r="4" fill="#87ffd4" class="signal"/><circle cx="32" cy="132" r="4" fill="#36355c"/><path d="M918 183v-78m-15 12h30m-15 15l14-15" fill="none" stroke="#222340" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="911" y="112" width="14" height="28" rx="6" fill="#222340"/><circle cx="918" cy="119" r="4" fill="#87ffd4" class="signal"/><circle cx="918" cy="132" r="4" fill="#36355c"/></g><path d="M120 240H840" fill="none" stroke="#ffacc6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="120" cy="240" r="20" fill="#171b31"/><circle cx="120" cy="240" r="16" fill="#ffacc6"/><text x="120" y="246" text-anchor="middle" font-size="15" fill="#171b31" font-weight="700" >01</text>
+<text x="120" y="286" text-anchor="middle" font-size="26" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Plan</text>
+<text x="120" y="312" text-anchor="middle" font-size="16" fill="#9ec7ff" font-weight="600" >設計</text>
+<text x="120" y="341" text-anchor="middle" font-size="16" fill="#c9c6dc" font-weight="450" >Choose the architecture</text>
+<circle cx="360" cy="240" r="20" fill="#171b31"/><circle cx="360" cy="240" r="16" fill="#ffacc6"/><text x="360" y="246" text-anchor="middle" font-size="15" fill="#171b31" font-weight="700" >02</text>
+<text x="360" y="286" text-anchor="middle" font-size="26" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Delegate</text>
+<text x="360" y="312" text-anchor="middle" font-size="16" fill="#9ec7ff" font-weight="600" >実装</text>
+<text x="360" y="341" text-anchor="middle" font-size="16" fill="#c9c6dc" font-weight="450" >Brief the coding agent</text>
+<circle cx="600" cy="240" r="20" fill="#171b31"/><circle cx="600" cy="240" r="16" fill="#ffacc6"/><text x="600" y="246" text-anchor="middle" font-size="15" fill="#171b31" font-weight="700" >03</text>
+<text x="600" y="286" text-anchor="middle" font-size="26" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Review</text>
+<text x="600" y="312" text-anchor="middle" font-size="16" fill="#9ec7ff" font-weight="600" >確認</text>
+<text x="600" y="341" text-anchor="middle" font-size="16" fill="#c9c6dc" font-weight="450" >Read the diff</text>
+<circle cx="840" cy="240" r="20" fill="#171b31"/><circle cx="840" cy="240" r="16" fill="#ffacc6"/><text x="840" y="246" text-anchor="middle" font-size="15" fill="#171b31" font-weight="700" >04</text>
+<text x="840" y="286" text-anchor="middle" font-size="26" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Verify</text>
+<text x="840" y="312" text-anchor="middle" font-size="16" fill="#9ec7ff" font-weight="600" >検証</text>
+<text x="840" y="341" text-anchor="middle" font-size="16" fill="#c9c6dc" font-weight="450" >Test on real hardware</text>
+<path d="M36 370H924" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 5"/>
+<text x="120" y="402" text-anchor="middle" font-size="16" fill="#92dbcc" font-weight="600" >Simple</text>
+<text x="360" y="402" text-anchor="middle" font-size="16" fill="#92dbcc" font-weight="600" >Open</text>
+<text x="600" y="402" text-anchor="middle" font-size="16" fill="#92dbcc" font-weight="600" >Reliable</text>
+<text x="840" y="402" text-anchor="middle" font-size="16" fill="#92dbcc" font-weight="600" >Durable</text>
 </svg>
