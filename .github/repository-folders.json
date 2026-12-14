@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "folders": [
+    {
+      "id": "c365142e-e4b5-418f-aa26-76f471595bd8",
+      "name": "Public Acceptance",
+      "repositories": [
+        "RepoCanopy"
+      ],
+      "children": []
+    }
+  ]
+}
