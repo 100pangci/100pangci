@@ -8,11 +8,6 @@
 </picture>
 </p>
 
-<p align="center">
-  <a href="https://github.com/100pangci/TeleVault"><strong>TeleVault</strong></a> ·
-  <a href="https://github.com/100pangci/Lunavane"><strong>Lunavane</strong></a> ·
-  <a href="https://github.com/100pangci/RepoCanopy"><strong>RepoCanopy</strong></a>
-</p>
 
 > **I care more about understanding how a system works than memorizing how to use it.**
 
