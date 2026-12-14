@@ -1,55 +1,63 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="375" viewBox="0 0 960 375" role="img" aria-labelledby="title desc">
-<title id="title">100pangci / SYSTEMS FIRST</title><desc id="desc">Animated schematic profile banner. Architecture before execution.</desc>
-<defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#2c3b42" stroke-opacity=".48"/></pattern><linearGradient id="scan" x1="0" x2="0" y1="0" y2="1"><stop stop-color="#c9ff55" stop-opacity="0"/><stop offset="1" stop-color="#c9ff55" stop-opacity=".18"/></linearGradient></defs>
-<style>
- .ring {transform-origin:776px 188px;animation:rotate 16s linear infinite}
- .core {animation:core 5s ease-in-out infinite;transform-origin:776px 188px}
- .scan {animation:scan 5s ease-in-out infinite}
- .signal,.cursor {animation:pulse 2.8s ease-in-out infinite}
- @keyframes rotate {to{transform:rotate(360deg)}}
- @keyframes core {0%,100%{transform:scale(1)}50%{transform:scale(.94)}}
- @keyframes scan {0%,100%{transform:translateY(-76px);opacity:0}50%{transform:translateY(76px);opacity:1}}
- @keyframes pulse {0%,100%{opacity:1}50%{opacity:.3}}
- 
-@media (prefers-reduced-motion: reduce) { * {animation:none!important} }
-</style>
-<g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
-<rect x="1" y="1" width="958" height="373" rx="12" fill="#090d10" stroke="#27343c"/>
-<rect x="601" y="46" width="337" height="286" fill="url(#grid)" opacity=".8"/>
-<path d="M24 44H936M24 332H936" stroke="#27343c"/>
-<path d="M24 61v-17h17m895 17v-17h-17M24 315v17h17m895-17v17h-17" stroke="#c9ff55" fill="none" stroke-width="2"/>
-<path d="M607 58V319" stroke="#27343c" stroke-dasharray="3 7"/>
-<circle cx="30" cy="23" r="4" fill="#c9ff55" class="signal"/>
-<text x="43" y="28" fill="#c9ff55" font-size="13" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="1.2">PROFILE://100PANGCI</text>
-<text x="650" y="28" fill="#889a99" font-size="12" font-weight="500" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" >ENGINEERING / PERSONAL</text><rect x="835" y="21" width="7" height="12" fill="#c9ff55" opacity="0.28"/><rect x="847" y="19" width="7" height="14" fill="#c9ff55" opacity="0.35"/><rect x="859" y="17" width="7" height="16" fill="#c9ff55" opacity="0.42"/><rect x="871" y="15" width="7" height="18" fill="#c9ff55" opacity="0.49"/><rect x="883" y="21" width="7" height="12" fill="#c9ff55" opacity="0.56"/><rect x="895" y="19" width="7" height="14" fill="#c9ff55" opacity="0.63"/><rect x="907" y="17" width="7" height="16" fill="#c9ff55" opacity="0.70"/>
-<text x="36" y="78" fill="#c9ff55" font-size="13" font-weight="650" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing="1.7">01 / SYSTEMS ENGINEERING</text>
-<text x="32" y="150" fill="#f0f3f0" font-size="74" font-weight="830" letter-spacing="-2.5">SYSTEMS</text>
-<text x="32" y="224" fill="#c9ff55" font-size="74" font-weight="830" letter-spacing="-2.5">FIRST.</text>
-<text x="37" y="254" fill="#b0bebd" font-size="14" font-weight="500" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" >100pangci   /   independent developer</text>
-<rect x="36" y="272" width="547" height="43" rx="4" fill="#10181d" stroke="#27343c"/>
-<text x="49" y="299" fill="#c9ff55" font-size="17" font-weight="700" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" >&gt;</text><text x="70" y="299" fill="#f0f3f0" font-size="16" font-weight="600" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" >Architecture before execution.</text>
-<rect x="393" y="284" width="9" height="17" rx="1" fill="#c9ff55" class="cursor"/>
-<g fill="none" stroke="#2c3b42">
- <circle cx="776" cy="188" r="127" stroke-dasharray="3 7"/><circle cx="776" cy="188" r="105"/><circle cx="776" cy="188" r="78"/>
- <path d="M631 188H916M776 52V324" stroke-dasharray="3 6"/>
- <path d="M662 84h-22v22m250-22h22v22M662 292h-22v-22m250 22h22v-22"/>
+<title id="title">Systems first. / 100pangci</title><desc id="desc">A quiet Japanese-inspired development-room illustration. Architecture before execution.</desc>
+<defs><linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#30365c"/><stop offset="1" stop-color="#86698b"/></linearGradient>
+<linearGradient id="glass" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff" stop-opacity=".16"/><stop offset=".55" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<clipPath id="scene"><rect x="538" y="46" width="390" height="288" rx="8"/></clipPath></defs><style>.clouds {animation:drift 18s ease-in-out infinite alternate}.steam {animation:steam 4s ease-in-out infinite}.cursor {animation:blink 2.8s ease-in-out infinite}
+@keyframes drift{to{transform:translateX(12px)}} @keyframes steam{0%,100%{opacity:.35;transform:translateY(3px)}50%{opacity:.9;transform:translateY(-3px)}} @keyframes blink{0%,100%{opacity:1}50%{opacity:.25}}
+@media (prefers-reduced-motion: reduce) {*{animation:none!important}}</style>
+<g font-family="system-ui, -apple-system, Segoe UI, sans-serif"><rect x="1" y="1" width="958" height="373" rx="16" fill="#1e2334" stroke="#41465d"/><text x="32" y="34" font-size="15" fill="#f0a8c1" font-weight="600" font-family="Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, sans-serif" letter-spacing="1.7">開発者のノート</text><text x="186" y="34" font-size="12" fill="#aea1b9" font-weight="600" letter-spacing="1.4">/  DEVELOPER'S NOTE</text>
+<path d="M32 46H508" fill="none" stroke="#41465d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="32" y="76" font-size="14" fill="#c7c1d1" font-weight="500" >100pangci  /  independent developer</text>
+<text x="29" y="143" font-size="68" fill="#f3edf2" font-weight="700" font-family="Georgia, Noto Serif, serif" letter-spacing="-2">Systems</text>
+<text x="29" y="211" font-size="68" fill="#f0a8c1" font-weight="700" font-family="Georgia, Noto Serif, serif" letter-spacing="-2">first.</text>
+<text x="33" y="251" font-size="18" fill="#afbef5" font-weight="600" font-family="Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, sans-serif" >仕組みを、考える。</text>
+<text x="33" y="277" font-size="19" fill="#f3edf2" font-weight="600" >Architecture before execution.</text>
+<path d="M32 300H508" fill="none" stroke="#41465d" stroke-width="1" stroke-linecap="round" stroke-linejoin="round" />
+<text x="32" y="324" font-size="11.5" fill="#aea1b9" font-weight="650" letter-spacing=".7">OPEN SOURCE  /  SELF-HOSTED  /  AI-ASSISTED</text>
+<g clip-path="url(#scene)">
+<rect x="538" y="46" width="390" height="288" fill="url(#sky)"/>
+<circle cx="827" cy="107" r="36" fill="#fbe1b9" opacity=".95"/>
+<g fill="#e0c6d6" opacity="0.32" class="clouds">
+ <path d="M555 106q34-18 65-10q23 7 47 4q-18 14-50 13q-27-1-62-7z"/>
+ <path d="M744 150q39-15 58-7q24 9 58 2q-25 16-61 12q-23-3-55-7z"/>
 </g>
-<g class="ring" stroke="#c9ff55" stroke-width="2.4" fill="none">
- <path d="M776 73A115 115 0 0 1 879 137M776 303A115 115 0 0 1 673 239" stroke-linecap="round"/>
- <circle cx="776" cy="73" r="5" fill="#c9ff55"/><circle cx="776" cy="303" r="4" fill="#eb9fff" stroke="none"/>
+<path d="M538 233L634 139l35 33 37-30 88 90z" fill="#645c8a" opacity=".95"/>
+<path d="M538 227L595 180l47 41 86-60 92 70 52-43 56 41V280H538Z" fill="#474e78"/>
+<g opacity=".95"><rect x="551" y="220" width="32" height="55" fill="#555b82"/><path d="M567.96 220v-12" stroke="#38415f" stroke-width="1.5"/><rect x="567" y="229" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="577" y="229" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="557" y="242" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="567" y="242" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="557" y="255" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="577" y="255" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="567" y="268" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="577" y="268" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="584" y="207" width="42" height="68" fill="#38415f"/><rect x="600" y="216" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="610" y="216" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="590" y="229" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="600" y="229" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="620" y="229" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="590" y="242" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="610" y="242" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="620" y="242" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="600" y="255" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="610" y="255" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="590" y="268" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="600" y="268" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="620" y="268" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="630" y="233" width="27" height="42" fill="#555b82"/><rect x="636" y="242" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="646" y="242" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="636" y="255" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="646" y="268" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="660" y="192" width="37" height="83" fill="#38415f"/><path d="M679.61 192v-12" stroke="#38415f" stroke-width="1.5"/><rect x="676" y="201" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="686" y="201" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="666" y="214" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="676" y="214" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="666" y="227" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="686" y="227" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="676" y="240" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="686" y="240" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="666" y="253" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="676" y="253" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="666" y="266" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="686" y="266" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="700" y="214" width="44" height="61" fill="#555b82"/><rect x="716" y="223" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="726" y="223" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="706" y="236" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="716" y="236" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="736" y="236" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="706" y="249" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="726" y="249" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="736" y="249" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="716" y="262" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="726" y="262" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="746" y="228" width="27" height="47" fill="#38415f"/><rect x="752" y="237" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="762" y="237" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="752" y="250" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="762" y="263" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="775" y="204" width="44" height="71" fill="#555b82"/><path d="M798.32 204v-12" stroke="#38415f" stroke-width="1.5"/><rect x="781" y="213" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="791" y="213" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="811" y="213" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="781" y="226" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="801" y="226" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="811" y="226" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="791" y="239" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="801" y="239" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="781" y="252" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="791" y="252" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="811" y="252" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="781" y="265" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="801" y="265" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="811" y="265" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="822" y="222" width="31" height="53" fill="#38415f"/><rect x="828" y="231" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="838" y="231" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="828" y="244" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="838" y="257" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="856" y="187" width="37" height="88" fill="#555b82"/><rect x="862" y="196" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="872" y="196" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="862" y="209" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="882" y="209" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="872" y="222" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="882" y="222" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="862" y="235" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="872" y="235" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="862" y="248" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="882" y="248" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="872" y="261" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="882" y="261" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="897" y="216" width="31" height="59" fill="#38415f"/><path d="M913.43 216v-12" stroke="#38415f" stroke-width="1.5"/><rect x="913" y="225" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="903" y="238" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="913" y="238" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="903" y="251" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/><rect x="913" y="264" width="4" height="5" rx=".7" fill="#fbe1b9" opacity="0.76"/></g>
+<rect x="538" y="46" width="390" height="242" fill="url(#glass)"/>
+<path d="M737 46V274M538 174H928" stroke="#48465c" stroke-width="5"/>
+<path d="M539 274H927" stroke="#48465c" stroke-width="8"/>
+<path d="M538 280H928V334H538Z" fill="#5a536d"/>
+<path d="M538 319H928V334H538Z" fill="#45445b"/>
+<!-- notebook, computer and a quiet cup of tea -->
+<g fill="#e0c6d6" stroke="#8686ad" stroke-width="1.2">
+ <path d="M553 299l61-7 32 12-61 10z"/><path d="M558 298l53-5 25 9-51 8z" fill="#292e41"/>
+ <path d="M579 299l9 10m3-12 9 10m3-11 9 10" stroke="#aea1b9" stroke-width=".75"/>
 </g>
-<g class="core" fill="none" stroke="#c9ff55" stroke-width="1.8" stroke-linejoin="round">
- <path d="M776 112L842 150V226L776 264L710 226V150Z" fill="#10190b" fill-opacity=".72"/>
- <path d="M776 112V188L842 226M710 226L776 188L842 150M710 150L776 188V264"/>
- <path d="M776 144L814 166V210L776 232L738 210V166Z" stroke="#eb9fff" stroke-dasharray="4 4"/>
- <path d="M776 112L776 144M842 150L814 166M842 226L814 210M776 264L776 232M710 226L738 210M710 150L738 166" stroke="#6a8c34"/>
- <circle cx="776" cy="188" r="5" fill="#c9ff55"/>
+<path d="M566 293l52 0" stroke="#f0a8c1" stroke-width="2.3" stroke-linecap="round"/>
+<g stroke="#8686ad" stroke-width="1.5" stroke-linejoin="round">
+ <rect x="667" y="223" width="135" height="83" rx="6" fill="#8f95bc"/>
+ <rect x="674" y="230" width="121" height="68" rx="3" fill="#20273d" stroke="none"/>
+ <path d="M665 304h139l17 10H649z" fill="#8f95bc"/>
+ <path d="M700 305h56l6 3h-68z" fill="#8686ad" opacity=".55" stroke="none"/>
 </g>
-<path d="M636 104H686L708 126M864 253L887 276H924" stroke="#6a8c34" fill="none" stroke-dasharray="4 3"/>
-<g class="scan"><path d="M628 188H924" stroke="#c9ff55" opacity=".28" stroke-width="1.2"/><rect x="628" y="176" width="296" height="12" fill="url(#scan)" opacity=".5"/></g>
-<text x="641" y="79" fill="#c9ff55" font-size="11" font-weight="500" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" >CORE / 00</text><text x="837" y="312" fill="#889a99" font-size="11" font-weight="500" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" >ITERATE / ∞</text>
+<g stroke="#fbe1b9" stroke-width="1.4" stroke-linecap="round" opacity=".85">
+ <path d="M686 243l5 4-5 4m9 0h12"/>
+ <path d="M686 260h51m-51 6h38m-38 6h60m-60 6h27" opacity=".53"/>
+</g><rect x="716" y="277" width="5" height="6" rx=".7" fill="#fbe1b9" class="cursor"/>
+<g stroke="#8686ad" stroke-width="1.5" stroke-linejoin="round">
+ <ellipse cx="859" cy="307" rx="25" ry="5" fill="#e0c6d6" opacity=".9"/>
+ <path d="M878 286q15-1 13 9q-1 9-15 8" fill="none"/>
+ <path d="M843 281h34v18q-3 9-17 9q-14 0-17-9z" fill="#e0c6d6"/>
+ <ellipse cx="860" cy="281" rx="17" ry="4" fill="#292e41"/>
+ <ellipse cx="860" cy="282" rx="13" ry="2.5" fill="#e6c095"/>
+</g>
+<g stroke="#e0c6d6" stroke-width="1.6" fill="none" stroke-linecap="round" class="steam">
+ <path d="M855 272q-8-7 0-14q6-6 0-13"/><path d="M865 273q8-7 0-14q-7-7 0-15"/>
+</g>
+</g>
+<rect x="538" y="46" width="390" height="288" rx="8" fill="none" stroke="#41465d" stroke-width="1.4"/>
 
-<text x="32" y="357" fill="#b0bebd" font-size="12" font-weight="500" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" letter-spacing=".8">OPEN SOURCE / SELF-HOSTED / AI-ASSISTED</text>
-<text x="928" y="357" fill="#c9ff55" font-size="13" font-weight="650" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" text-anchor="end">v∞</text>
-
+<g transform="translate(517 48)" fill="#f0a8c1" opacity="0.85" class=""><ellipse cx="0" cy="-5.58" rx="3.06" ry="5.67" transform="rotate(0)"/><ellipse cx="0" cy="-5.58" rx="3.06" ry="5.67" transform="rotate(72)"/><ellipse cx="0" cy="-5.58" rx="3.06" ry="5.67" transform="rotate(144)"/><ellipse cx="0" cy="-5.58" rx="3.06" ry="5.67" transform="rotate(216)"/><ellipse cx="0" cy="-5.58" rx="3.06" ry="5.67" transform="rotate(288)"/><circle r="1.44" fill="#fbe1b9"/></g><g transform="translate(508 29)" fill="#f0a8c1" opacity="0.6" class=""><ellipse cx="0" cy="-3.1" rx="1.7000000000000002" ry="3.15" transform="rotate(0)"/><ellipse cx="0" cy="-3.1" rx="1.7000000000000002" ry="3.15" transform="rotate(72)"/><ellipse cx="0" cy="-3.1" rx="1.7000000000000002" ry="3.15" transform="rotate(144)"/><ellipse cx="0" cy="-3.1" rx="1.7000000000000002" ry="3.15" transform="rotate(216)"/><ellipse cx="0" cy="-3.1" rx="1.7000000000000002" ry="3.15" transform="rotate(288)"/><circle r="0.8" fill="#fbe1b9"/></g>
+<text x="928" y="357" font-size="12" fill="#aea1b9" font-weight="600" font-family="Hiragino Kaku Gothic ProN, Yu Gothic, Noto Sans CJK JP, sans-serif" text-anchor="end">小さな積み重ね</text><text x="32" y="357" font-size="12" fill="#aea1b9" font-weight="600" letter-spacing="1">01  /  SYSTEMS ENGINEERING</text>
 </g></svg>
