@@ -1,16 +1,29 @@
-## Hi there 👋
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
+  <img src="assets/hero-dark.svg" width="100%" alt="100pangci. Systems first. Architecture, automation, open source.">
+</picture>
+</p>
 
-<!--
-**100pangci/100pangci** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+> **I care more about understanding how a system works than memorizing how to use it.**
 
-Here are some ideas to get you started:
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/workflow-light.svg">
+  <img src="assets/workflow-dark.svg" width="100%" alt="My engineering loop: reason about architecture, delegate execution, review critically, validate in reality, and iterate. Core principles: simplicity, autonomy, reliability, longevity.">
+</picture>
+</p>
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
+  <img src="assets/stack-dark.svg" width="100%" alt="Tech stack: Linux, Fedora, systemd, SELinux, XFS, Podman; Rust, Kotlin, C and C++, Python, TypeScript, C#; Android, Kotlin Multiplatform, Tauri, Web; OpenWrt, TCP/IP, ZeroTier; Git, GitHub Actions, OCI, CLI; reasoning models and coding agents.">
+</picture>
+</p>
+
+<p align="center"><code>BUILD / VALIDATE / ITERATE</code></p>
+
+<p align="center"><em>Think structurally. Execute deliberately. Leave things better than you found them.</em></p>
