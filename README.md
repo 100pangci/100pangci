@@ -4,13 +4,13 @@
   <source media="(max-width: 700px)" srcset="assets/hero-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" width="100%" alt="100pangci · Independent developer. Systems first. Architecture before execution. Open source, self-hosted, AI-assisted.">
+  <img src="assets/hero-dark.svg" width="100%" alt="100pangci · Shanghai skyline from Huangpu Park, with a ferry on the river. Independent developer. Systems first. Architecture before execution. Open source, self-hosted, AI-assisted.">
 </picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/100pangci/TeleVault"><strong>TeleVault</strong></a>　·
-  <a href="https://github.com/100pangci/Lunavane"><strong>Lunavane</strong></a>　·
+  <a href="https://github.com/100pangci/TeleVault"><strong>TeleVault</strong></a> ·
+  <a href="https://github.com/100pangci/Lunavane"><strong>Lunavane</strong></a> ·
   <a href="https://github.com/100pangci/RepoCanopy"><strong>RepoCanopy</strong></a>
 </p>
 
@@ -22,7 +22,7 @@
   <source media="(max-width: 700px)" srcset="assets/workflow-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/workflow-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/workflow-light.svg">
-  <img src="assets/workflow-dark.svg" width="100%" alt="My engineering loop: reason about architecture, delegate execution, review critically, validate in reality, and iterate. Core principles: simplicity, autonomy, reliability, longevity.">
+  <img src="assets/workflow-dark.svg" width="100%" alt="A train connects four stops in my engineering workflow: reason about architecture, delegate execution, review critically, validate in reality, and iterate. Core principles: simplicity, autonomy, reliability, longevity.">
 </picture>
 </p>
 

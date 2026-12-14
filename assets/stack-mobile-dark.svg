@@ -1,24 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="775" viewBox="0 0 480 775" font-family="system-ui, sans-serif" role="img">
-<title>道具箱   /   TECHNOLOGY MATRIX</title>
-<rect x="1" y="1" width="478" height="773" rx="16" stroke="#41465d" fill="#1e2334"/>
-<text x="22" y="39" font-size="20" fill="#ffb6cd" font-weight="700">道具箱   /   TECHNOLOGY MATRIX</text>
-<rect x="14" y="58" width="452" height="104" rx="10" fill="#292e41" stroke="#41465d"/><text x="29" y="87" font-size="20" fill="#afbef5" font-weight="700">Systems</text>
-<text x="29" y="116" font-size="19" fill="#f3edf2" font-weight="400">Linux / Fedora / systemd / SELinux</text>
-<text x="29" y="143" font-size="19" fill="#f3edf2" font-weight="400">Podman / XFS</text>
-<rect x="14" y="172" width="452" height="131" rx="10" fill="#292e41" stroke="#41465d"/><text x="29" y="201" font-size="20" fill="#ffb6cd" font-weight="700">Languages</text>
-<text x="29" y="230" font-size="19" fill="#f3edf2" font-weight="400">Rust / Kotlin / Python / Go</text>
-<text x="29" y="257" font-size="19" fill="#f3edf2" font-weight="400">Java / C / C++ / C# / JavaScript / TypeScript</text>
-<text x="29" y="284" font-size="19" fill="#f3edf2" font-weight="400">Shell / PowerShell / Lua / Batch</text>
-<rect x="14" y="313" width="452" height="104" rx="10" fill="#292e41" stroke="#41465d"/><text x="29" y="342" font-size="20" fill="#afbef5" font-weight="700">Applications</text>
-<text x="29" y="371" font-size="19" fill="#f3edf2" font-weight="400">Android / KMP / Tauri / Vue / Web</text>
-<text x="29" y="398" font-size="19" fill="#f3edf2" font-weight="400">HTML / CSS</text>
-<rect x="14" y="427" width="452" height="104" rx="10" fill="#292e41" stroke="#41465d"/><text x="29" y="456" font-size="20" fill="#ffb6cd" font-weight="700">Networking</text>
-<text x="29" y="485" font-size="19" fill="#f3edf2" font-weight="400">TCP/IP / OpenWrt / ZeroTier</text>
-<text x="29" y="512" font-size="19" fill="#f3edf2" font-weight="400">Overlay networks</text>
-<rect x="14" y="541" width="452" height="104" rx="10" fill="#292e41" stroke="#41465d"/><text x="29" y="570" font-size="20" fill="#afbef5" font-weight="700">Delivery</text>
-<text x="29" y="599" font-size="19" fill="#f3edf2" font-weight="400">Git / GitHub Actions / OCI containers</text>
-<text x="29" y="626" font-size="19" fill="#f3edf2" font-weight="400">CLI / Automation</text>
-<rect x="14" y="655" width="452" height="104" rx="10" fill="#292e41" stroke="#41465d"/><text x="29" y="684" font-size="20" fill="#ffb6cd" font-weight="700">AI workflow</text>
-<text x="29" y="713" font-size="19" fill="#f3edf2" font-weight="400">Reasoning models / Coding agents</text>
-<text x="29" y="740" font-size="19" fill="#f3edf2" font-weight="400">Review / Validation</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="828" viewBox="0 0 480 828" font-family="system-ui, sans-serif" role="img"><title>Tools and languages</title>
+<rect width="480" height="828" rx="16" fill="#171b31"/>
+<text x="24" y="37" text-anchor="start" font-size="15" fill="#ffacc6" font-weight="700" >02　/　道具箱</text>
+<text x="456" y="37" text-anchor="end" font-size="15" fill="#c9c6dc" font-weight="600" letter-spacing="2">TOOLBOX</text>
+<text x="24" y="83" text-anchor="start" font-size="32" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Tools of the trade.</text>
+<style>.eyes{animation:blink 6s infinite;transform-origin:0 0}@keyframes blink{0%,48%,52%,100%{transform:scaleY(1)}50%{transform:scaleY(.08)}}@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style>
+<g transform="translate(414 87)"><path fill="#c9c6dc" d="M-19 18Q-28 16-32 6Q-37-4-42 2Q-39-10-30-3Q-27 2-23 4Q-24-9-15-13L-14-23L-6-16Q1-18 7-16L15-23L16-10Q23-2 17 7L20 18Z"/>
+<g class="eyes" fill="#171b31"><ellipse cx="-7" rx="1.8" ry="3"/><ellipse cx="7" rx="1.8" ry="3"/></g><path d="M-2 3h4L0 6Z" fill="#171b31"/></g><path d="M24 105H456" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(24 123) scale(.9)"><path d="M1 3h23v18H1ZM6 8l4 4-4 4m7 0h6" fill="none" stroke="#92dbcc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="62" y="141" text-anchor="start" font-size="19" fill="#92dbcc" font-weight="650" >Systems</text>
+<text x="24" y="171" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Linux / Fedora / systemd / SELinux</text>
+<text x="24" y="197" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Podman / XFS</text>
+<path d="M24 220H456" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(24 238) scale(.9)"><path d="M7 6L1 12l6 6M18 6l6 6-6 6M15 2l-5 20" fill="none" stroke="#ffacc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="62" y="256" text-anchor="start" font-size="19" fill="#ffacc6" font-weight="650" >Languages</text>
+<text x="24" y="286" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Rust / Kotlin / Python / Go / Java / C / C++ / C#</text>
+<text x="24" y="312" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >JavaScript / TypeScript / Shell / PowerShell</text>
+<text x="24" y="338" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Lua / Batch</text>
+<path d="M24 361H456" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(24 379) scale(.9)"><path d="M1 3h23v18H1ZM1 9h23M9 9v12" fill="none" stroke="#9ec7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="62" y="397" text-anchor="start" font-size="19" fill="#9ec7ff" font-weight="650" >Applications</text>
+<text x="24" y="427" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Android / KMP / Tauri / Vue / Web</text>
+<text x="24" y="453" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >HTML / CSS</text>
+<path d="M24 476H456" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(24 494) scale(.9)"><path d="M12 2l11 18H1ZM12 2v13L1 20M12 15l11 5" fill="none" stroke="#92dbcc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="62" y="512" text-anchor="start" font-size="19" fill="#92dbcc" font-weight="650" >Networking</text>
+<text x="24" y="542" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >TCP/IP / OpenWrt / ZeroTier</text>
+<text x="24" y="568" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Overlay networks</text>
+<path d="M24 591H456" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(24 609) scale(.9)"><path d="M12 1L1 7v12l11 5 11-5V7ZM1 7l11 6 11-6M12 13v11M6 4l11 6" fill="none" stroke="#ffacc6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="62" y="627" text-anchor="start" font-size="19" fill="#ffacc6" font-weight="650" >Delivery</text>
+<text x="24" y="657" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Git / GitHub Actions / OCI containers</text>
+<text x="24" y="683" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >CLI / Automation</text>
+<path d="M24 706H456" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(24 724) scale(.9)"><path d="M11 2Q11 12 1 13Q11 13 11 23Q12 13 21 13Q11 12 11 2ZM20 1v6M17 4h6" fill="none" stroke="#9ec7ff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</g><text x="62" y="742" text-anchor="start" font-size="19" fill="#9ec7ff" font-weight="650" >AI workflow</text>
+<text x="24" y="772" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Reasoning models / Coding agents</text>
+<text x="24" y="798" text-anchor="start" font-size="18" fill="#fff3eb" font-weight="400" >Review / Validation</text>
 </svg>

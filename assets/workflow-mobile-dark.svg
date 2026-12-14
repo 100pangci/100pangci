@@ -1,31 +1,35 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="480" height="534" viewBox="0 0 480 534" font-family="system-ui, sans-serif" role="img">
-<title>仕事の流れ   /   WORKFLOW</title>
-<rect x="1" y="1" width="478" height="532" rx="16" stroke="#41465d" fill="#1e2334"/>
-<text x="22" y="39" font-size="20" fill="#ffb6cd" font-weight="700">仕事の流れ   /   WORKFLOW</text>
-<text x="22" y="80" font-size="24" fill="#f3edf2" font-weight="700">Human-directed. AI-accelerated.</text>
-<text x="22" y="122" font-size="18" fill="#ffb6cd" font-weight="700">01</text>
-<text x="64" y="122" font-size="20" fill="#f3edf2" font-weight="700">Reason</text>
-<text x="163" y="122" font-size="16" fill="#afbef5" font-weight="600">設計</text>
-<text x="222" y="122" font-size="19" fill="#f3edf2" font-weight="400">Define architecture</text>
-<text x="22" y="173" font-size="18" fill="#ffb6cd" font-weight="700">02</text>
-<text x="64" y="173" font-size="20" fill="#f3edf2" font-weight="700">Execute</text>
-<text x="163" y="173" font-size="16" fill="#afbef5" font-weight="600">実装</text>
-<text x="222" y="173" font-size="19" fill="#f3edf2" font-weight="400">Delegate precisely</text>
-<text x="22" y="224" font-size="18" fill="#ffb6cd" font-weight="700">03</text>
-<text x="64" y="224" font-size="20" fill="#f3edf2" font-weight="700">Review</text>
-<text x="163" y="224" font-size="16" fill="#afbef5" font-weight="600">確認</text>
-<text x="222" y="224" font-size="19" fill="#f3edf2" font-weight="400">Inspect the changes</text>
-<text x="22" y="275" font-size="18" fill="#ffb6cd" font-weight="700">04</text>
-<text x="64" y="275" font-size="20" fill="#f3edf2" font-weight="700">Validate</text>
-<text x="163" y="275" font-size="16" fill="#afbef5" font-weight="600">検証</text>
-<text x="222" y="275" font-size="19" fill="#f3edf2" font-weight="400">Test against reality</text>
-<path d="M22 301H458" stroke="#41465d"/><text x="22" y="340" font-size="19" fill="#ffb6cd" font-weight="700">大切にすること   /   PRINCIPLES</text>
-<text x="22" y="382" font-size="19" fill="#afbef5" font-weight="700">Simple</text>
-<text x="137" y="382" font-size="19" fill="#f3edf2" font-weight="400">Solve the real problem.</text>
-<text x="22" y="422" font-size="19" fill="#afbef5" font-weight="700">Open</text>
-<text x="137" y="422" font-size="19" fill="#f3edf2" font-weight="400">Keep systems transparent.</text>
-<text x="22" y="462" font-size="19" fill="#afbef5" font-weight="700">Reliable</text>
-<text x="137" y="462" font-size="19" fill="#f3edf2" font-weight="400">Automate. Observe. Recover.</text>
-<text x="22" y="502" font-size="19" fill="#afbef5" font-weight="700">Durable</text>
-<text x="137" y="502" font-size="19" fill="#f3edf2" font-weight="400">Build for real users.</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="341" viewBox="0 0 480 341" font-family="system-ui, sans-serif" role="img"><title>Engineering workflow</title>
+<rect width="480" height="341" rx="16" fill="#171b31"/>
+<text x="24" y="37" text-anchor="start" font-size="15" fill="#ffacc6" font-weight="700" >01　/　仕事の流れ</text>
+<text x="456" y="37" text-anchor="end" font-size="15" fill="#c9c6dc" font-weight="600" letter-spacing="2">WORKFLOW</text>
+<text x="24" y="83" text-anchor="start" font-size="24" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Human-directed. AI-accelerated.</text>
+<style>.train{animation:ride 16s linear infinite;animation-delay:-8s}
+@keyframes ride{from{transform:translateX(-600px)}to{transform:translateX(600px)}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}</style><path d="M0 133H480" fill="none" stroke="#ffacc6" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M0 139H480" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<g class="train">
+<g transform="translate(173 113)">
+<g transform="translate(0)"><rect y="2" width="44" height="15" rx="4" fill="#fff3eb"/><path d="M2 14h40" stroke="#d64269" stroke-width="2"/><path d="M4 8h36" stroke="#171b31" stroke-width="6" stroke-dasharray="6 2"/><path d="M6 18h6m20 0h6" stroke="#c9c6dc" stroke-width="3"/></g>
+<g transform="translate(45)"><rect y="2" width="44" height="15" rx="4" fill="#fff3eb"/><path d="M2 14h40" stroke="#d64269" stroke-width="2"/><path d="M4 8h36" stroke="#171b31" stroke-width="6" stroke-dasharray="6 2"/><path d="M6 18h6m20 0h6" stroke="#c9c6dc" stroke-width="3"/></g>
+<g transform="translate(90)"><rect y="2" width="44" height="15" rx="4" fill="#fff3eb"/><path d="M2 14h40" stroke="#d64269" stroke-width="2"/><path d="M4 8h36" stroke="#171b31" stroke-width="6" stroke-dasharray="6 2"/><path d="M6 18h6m20 0h6" stroke="#c9c6dc" stroke-width="3"/></g></g></g><circle cx="60" cy="134" r="7" stroke="#ffacc6" stroke-width="3" fill="#171b31"/><text x="60" y="173" text-anchor="middle" font-size="16" fill="#9ec7ff" font-weight="600" >設計</text>
+<text x="60" y="201" text-anchor="middle" font-size="21" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Reason</text>
+<text x="60" y="228" text-anchor="middle" font-size="16" fill="#c9c6dc" font-weight="400" >Define</text>
+<text x="60" y="248" text-anchor="middle" font-size="16" fill="#c9c6dc" font-weight="400" >architecture</text>
+<circle cx="180" cy="134" r="7" stroke="#ffacc6" stroke-width="3" fill="#171b31"/><text x="180" y="173" text-anchor="middle" font-size="16" fill="#9ec7ff" font-weight="600" >実装</text>
+<text x="180" y="201" text-anchor="middle" font-size="21" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Execute</text>
+<text x="180" y="228" text-anchor="middle" font-size="16" fill="#c9c6dc" font-weight="400" >Delegate</text>
+<text x="180" y="248" text-anchor="middle" font-size="16" fill="#c9c6dc" font-weight="400" >precisely</text>
+<circle cx="300" cy="134" r="7" stroke="#ffacc6" stroke-width="3" fill="#171b31"/><text x="300" y="173" text-anchor="middle" font-size="16" fill="#9ec7ff" font-weight="600" >確認</text>
+<text x="300" y="201" text-anchor="middle" font-size="21" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Review</text>
+<text x="300" y="228" text-anchor="middle" font-size="16" fill="#c9c6dc" font-weight="400" >Inspect</text>
+<text x="300" y="248" text-anchor="middle" font-size="16" fill="#c9c6dc" font-weight="400" >the changes</text>
+<circle cx="420" cy="134" r="7" stroke="#ffacc6" stroke-width="3" fill="#171b31"/><text x="420" y="173" text-anchor="middle" font-size="16" fill="#9ec7ff" font-weight="600" >検証</text>
+<text x="420" y="201" text-anchor="middle" font-size="21" fill="#fff3eb" font-weight="700" font-family="Georgia, serif">Validate</text>
+<text x="420" y="228" text-anchor="middle" font-size="16" fill="#c9c6dc" font-weight="400" >Test</text>
+<text x="420" y="248" text-anchor="middle" font-size="16" fill="#c9c6dc" font-weight="400" >against reality</text>
+<path d="M24 281H456" fill="none" stroke="#3e405c" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="60" y="317" text-anchor="middle" font-size="16" fill="#ffacc6" font-weight="600" >Simple</text>
+<text x="180" y="317" text-anchor="middle" font-size="16" fill="#ffacc6" font-weight="600" >Open</text>
+<text x="300" y="317" text-anchor="middle" font-size="16" fill="#ffacc6" font-weight="600" >Reliable</text>
+<text x="420" y="317" text-anchor="middle" font-size="16" fill="#ffacc6" font-weight="600" >Durable</text>
 </svg>
