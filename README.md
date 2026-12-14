@@ -4,7 +4,7 @@
   <source media="(max-width: 700px)" srcset="assets/hero-mobile-light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg">
-  <img src="assets/hero-dark.svg" width="100%" alt="100pangci · Shanghai skyline from Huangpu Park, with a ferry on the river. Independent developer. Systems first. Architecture before execution. Open source, self-hosted, AI-assisted.">
+  <img src="assets/hero-dark.svg" width="100%" alt="100pangci · Shanghai skyline from the Bund, with a ferry on the river. Independent developer. Systems first. Architecture before execution. Open source, self-hosted, AI-assisted.">
 </picture>
 </p>
 
