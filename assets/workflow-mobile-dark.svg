@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="534" viewBox="0 0 480 534" font-family="system-ui, sans-serif" role="img">
+<title>仕事の流れ   /   WORKFLOW</title>
+<rect x="1" y="1" width="478" height="532" rx="16" stroke="#41465d" fill="#1e2334"/>
+<text x="22" y="39" font-size="20" fill="#ffb6cd" font-weight="700">仕事の流れ   /   WORKFLOW</text>
+<text x="22" y="80" font-size="24" fill="#f3edf2" font-weight="700">Human-directed. AI-accelerated.</text>
+<text x="22" y="122" font-size="18" fill="#ffb6cd" font-weight="700">01</text>
+<text x="64" y="122" font-size="20" fill="#f3edf2" font-weight="700">Reason</text>
+<text x="163" y="122" font-size="16" fill="#afbef5" font-weight="600">設計</text>
+<text x="222" y="122" font-size="19" fill="#f3edf2" font-weight="400">Define architecture</text>
+<text x="22" y="173" font-size="18" fill="#ffb6cd" font-weight="700">02</text>
+<text x="64" y="173" font-size="20" fill="#f3edf2" font-weight="700">Execute</text>
+<text x="163" y="173" font-size="16" fill="#afbef5" font-weight="600">実装</text>
+<text x="222" y="173" font-size="19" fill="#f3edf2" font-weight="400">Delegate precisely</text>
+<text x="22" y="224" font-size="18" fill="#ffb6cd" font-weight="700">03</text>
+<text x="64" y="224" font-size="20" fill="#f3edf2" font-weight="700">Review</text>
+<text x="163" y="224" font-size="16" fill="#afbef5" font-weight="600">確認</text>
+<text x="222" y="224" font-size="19" fill="#f3edf2" font-weight="400">Inspect the changes</text>
+<text x="22" y="275" font-size="18" fill="#ffb6cd" font-weight="700">04</text>
+<text x="64" y="275" font-size="20" fill="#f3edf2" font-weight="700">Validate</text>
+<text x="163" y="275" font-size="16" fill="#afbef5" font-weight="600">検証</text>
+<text x="222" y="275" font-size="19" fill="#f3edf2" font-weight="400">Test against reality</text>
+<path d="M22 301H458" stroke="#41465d"/><text x="22" y="340" font-size="19" fill="#ffb6cd" font-weight="700">大切にすること   /   PRINCIPLES</text>
+<text x="22" y="382" font-size="19" fill="#afbef5" font-weight="700">Simple</text>
+<text x="137" y="382" font-size="19" fill="#f3edf2" font-weight="400">Solve the real problem.</text>
+<text x="22" y="422" font-size="19" fill="#afbef5" font-weight="700">Open</text>
+<text x="137" y="422" font-size="19" fill="#f3edf2" font-weight="400">Keep systems transparent.</text>
+<text x="22" y="462" font-size="19" fill="#afbef5" font-weight="700">Reliable</text>
+<text x="137" y="462" font-size="19" fill="#f3edf2" font-weight="400">Automate. Observe. Recover.</text>
+<text x="22" y="502" font-size="19" fill="#afbef5" font-weight="700">Durable</text>
+<text x="137" y="502" font-size="19" fill="#f3edf2" font-weight="400">Build for real users.</text>
+</svg>
