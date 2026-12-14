@@ -20,7 +20,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/stack-dark.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/stack-light.svg">
-  <img src="assets/stack-dark.svg" width="100%" alt="Tech stack: Linux, Fedora, systemd, SELinux, XFS, Podman; Rust, Kotlin, C and C++, Python, TypeScript, C#; Android, Kotlin Multiplatform, Tauri, Web; OpenWrt, TCP/IP, ZeroTier; Git, GitHub Actions, OCI, CLI; reasoning models and coding agents.">
+  <img src="assets/stack-dark.svg" width="100%" alt="Tech stack: Linux, Fedora, systemd, SELinux, XFS, Podman; Rust, Kotlin, Python, Go, Java, C, C++, C#, JavaScript, TypeScript, Shell, PowerShell, Lua, Batch; Android, Kotlin Multiplatform, Tauri, Vue, HTML, CSS, Web; OpenWrt, TCP/IP, ZeroTier; Git, GitHub Actions, OCI, CLI; reasoning models and coding agents.">
 </picture>
 </p>
 
