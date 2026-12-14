@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="500" height="596" viewBox="0 0 500 596" font-family="system-ui, sans-serif" role="img"><title>100pangci · Systems first. A train crosses Shanghai under cherry blossoms.</title>
+<rect width="500" height="596" rx="16" fill="#a7d8f6"/>
+<g transform="translate(-460 226)"><defs>
+ <clipPath id="frame"><rect width="960" height="370" rx="17"/></clipPath>
+ <linearGradient id="sky" x2="0" y2="1"><stop stop-color="#a7d8f6"/><stop offset=".48" stop-color="#ffe6d8"/><stop offset=".81" stop-color="#ffab9d"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#fffbea" stop-opacity=".65"/><stop offset="1" stop-color="#fffbea" stop-opacity="0"/></radialGradient>
+ <pattern id="office" width="13" height="17" patternUnits="userSpaceOnUse"><path fill="#fff1da" d="M1 1h2v3H1zM6 9h5v2H6z"/></pattern>
+ <pattern id="rail" width="36" height="19" patternUnits="userSpaceOnUse"><path d="M0 0l18 19L36 0M0 0v19" stroke="#343250" stroke-width="3" fill="none"/></pattern>
+ <g id="car"><rect width="124" height="30" rx="4" fill="#ddd5df"/><path fill="#cd4669" d="M0 21h124v4H0z"/><path stroke="#71648b" stroke-width="3" d="M6 0h110M0 29h124"/><path fill="#343250" d="M4 5h116v14H4zM16 30h18v4H16zM90 30h18v4H90z"/>
+ <path stroke="#fff1da" stroke-width="10" stroke-dasharray="11 4" d="M7 12h110"/><path stroke="#71648b" stroke-width="2" d="M23 3v26m12 0V3m49 0v26m12 0V3"/></g>
+ <path id="petal" d="M0 0Q-8-4-4-12L-1-10L0-13Q6-7 0 0" fill="#ffb5ce"/>
+ <g id="bloom"><use xlink:href="#petal" transform="rotate(0)"/><use xlink:href="#petal" transform="rotate(72)"/><use xlink:href="#petal" transform="rotate(144)"/><use xlink:href="#petal" transform="rotate(216)"/><use xlink:href="#petal" transform="rotate(288)"/><circle r="2" fill="#fff3cd"/></g>
+</defs>
+<style>
+.train{animation:ride 19s linear infinite}
+@keyframes ride{from{transform:translateX(-1040px)}to{transform:translateX(560px)}}
+.drift{animation:drift 18s ease-in-out infinite alternate}
+@keyframes drift{to{transform:translateX(-42px)}}
+.fall{animation:fall 10s linear infinite}
+@keyframes fall{0%{transform:translate(100px,-80px) rotate(0deg);opacity:0}20%,75%{opacity:1}50%{transform:translate(-12px,35px) rotate(150deg)}100%{transform:translate(-110px,225px) rotate(410deg);opacity:0}}
+.spark{animation:shine 4s ease-in-out infinite alternate}
+@keyframes shine{to{opacity:.22}}
+@media(prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<g clip-path="url(#frame)"><rect width="960" height="370" fill="url(#sky)"/>
+<circle cx="711" cy="142" r="155" fill="url(#halo)"/><circle cx="711" cy="142" r="72" fill="#fffbea"/>
+<g class="drift" fill="#fff2e1" opacity=".5"><path d="M500 155l55-4 22-4 19 3 48 1 43 4zM764 116l55-6 34 3 117 3zM624 188l103-6 29 4 124 2zM366 213l72-7 15 3 68 4z"/></g><path fill="#d7929b" d="M-6 328V300h15v-5h15V283h16v-5h16V274h9v-5h10V264h6v-5h6V311h9v-5h9V278h13v-5h14V276h9v-5h9V262h11v-5h11V263h8v-5h9V298h12v-5h13V289h6v-5h6V278h15v-5h15V243h15v-5h15V262h14v-5h15V278h11v-5h12V271h5v-5h6V249h12v-5h12V276h5v-5h5V253h15v-5h15V228h9v-5h9V238h14v-5h15V255h14v-5h15V257h8v-5h9V221h13v-5h13V237h6v-5h7V259h9v-5h10V261h5v-5h6V245h15v-5h16V222h6v-5h6V257h12v-5h12V228h7v-5h7V215h13v-5h14V253h7v-5h8V240h5v-5h5V234h7v-5h7V248h14v-5h14V216h11v-5h12V240h9v-5h10V234h12v-5h12V235h5v-5h5V262h7v-5h8V223h9v-5h9V234h12v-5h13V215h13v-5h13V227h13v-5h13V225h7v-5h8V243h16v-5h17V328Z"/><path opacity=".46" fill="url(#office)" d="M-6 328V300h15v-5h15V283h16v-5h16V274h9v-5h10V264h6v-5h6V311h9v-5h9V278h13v-5h14V276h9v-5h9V262h11v-5h11V263h8v-5h9V298h12v-5h13V289h6v-5h6V278h15v-5h15V243h15v-5h15V262h14v-5h15V278h11v-5h12V271h5v-5h6V249h12v-5h12V276h5v-5h5V253h15v-5h15V228h9v-5h9V238h14v-5h15V255h14v-5h15V257h8v-5h9V221h13v-5h13V237h6v-5h7V259h9v-5h10V261h5v-5h6V245h15v-5h16V222h6v-5h6V257h12v-5h12V228h7v-5h7V215h13v-5h14V253h7v-5h8V240h5v-5h5V234h7v-5h7V248h14v-5h14V216h11v-5h12V240h9v-5h10V234h12v-5h12V235h5v-5h5V262h7v-5h8V223h9v-5h9V234h12v-5h13V215h13v-5h13V227h13v-5h13V225h7v-5h8V243h16v-5h17V328Z"/><g fill="#71648b" stroke="#71648b">
+<path d="M581 268l26-60 24 60M600 221l5-121h3l6 121" stroke-width="2"/>
+<path d="M596 213h22l-5-70h-12zM606 146V74" stroke-width="2"/>
+<circle cx="607" cy="137" r="10"/><circle cx="607" cy="202" r="19"/><circle cx="607" cy="104" r="4"/>
+<path d="M598 137h18m-26 64h34m-31 6h28M604 150v31" stroke="#ffab9d" stroke-width="2"/>
+<path d="M723 257L728 90Q740 69 754 72Q742 152 771 257Z"/>
+<path d="M730 91Q741 160 760 211L745 222Z" fill="#d7929b" stroke="none"/>
+<path fill-rule="evenodd" d="M779 259l5-128h29l8 128zM788 137l3 15h15l3-15z"/>
+<path d="M684 251v-63h5v-15h4v-11h4v-10h4v-9h3v-14h2v14h3v9h4v10h4v11h4v78z"/>
+<path d="M691 185h24m-20-9h17m-14-9h12m79-10v75m7-75v75" stroke="#d7929b" stroke-width="2"/></g><path fill="#71648b" d="M-6 328V298h13v-5h14V311h10v-5h10V312h5v-5h6V326h10v-5h10V302h6v-5h7V332h9v-5h9V324h13v-5h14V282h16v-5h16V302h9v-5h10V288h12v-5h12V275h13v-5h13V265h14v-5h14V274h9v-5h10V294h12v-5h13V299h13v-5h14V253h6v-5h7V254h14v-5h14V299h10v-5h11V263h8v-5h8V282h16v-5h16V241h6v-5h7V265h13v-5h14V282h11v-5h12V282h12v-5h12V246h5v-5h5V282h10v-5h11V274h5v-5h5V249h8v-5h8V247h11v-5h11V256h16v-5h17V287h11v-5h11V257h6v-5h6V246h5v-5h6V240h6v-5h6V249h9v-5h10V264h7v-5h7V287h14v-5h15V241h12v-5h13V273h8v-5h9V252h10v-5h11V277h5v-5h5V245h12v-5h13V269h9v-5h10V248h12v-5h12V286h11v-5h12V277h9v-5h10V267h8v-5h8V280h7v-5h7V328Z"/><path opacity=".46" fill="url(#office)" d="M-6 328V298h13v-5h14V311h10v-5h10V312h5v-5h6V326h10v-5h10V302h6v-5h7V332h9v-5h9V324h13v-5h14V282h16v-5h16V302h9v-5h10V288h12v-5h12V275h13v-5h13V265h14v-5h14V274h9v-5h10V294h12v-5h13V299h13v-5h14V253h6v-5h7V254h14v-5h14V299h10v-5h11V263h8v-5h8V282h16v-5h16V241h6v-5h7V265h13v-5h14V282h11v-5h12V282h12v-5h12V246h5v-5h5V282h10v-5h11V274h5v-5h5V249h8v-5h8V247h11v-5h11V256h16v-5h17V287h11v-5h11V257h6v-5h6V246h5v-5h6V240h6v-5h6V249h9v-5h10V264h7v-5h7V287h14v-5h15V241h12v-5h13V273h8v-5h9V252h10v-5h11V277h5v-5h5V245h12v-5h13V269h9v-5h10V248h12v-5h12V286h11v-5h12V277h9v-5h10V267h8v-5h8V280h7v-5h7V328Z"/><path fill="#343250" d="M-6 328V337h16v-5h16V356h14v-5h14V323h5v-5h6V337h6v-5h7V345h14v-5h15V346h14v-5h15V314h6v-5h6V317h11v-5h12V297h9v-5h10V298h7v-5h7V296h11v-5h11V301h10v-5h11V333h7v-5h8V331h13v-5h14V281h16v-5h16V305h7v-5h8V312h5v-5h6V306h14v-5h15V308h12v-5h12V281h5v-5h6V300h9v-5h9V270h8v-5h8V300h13v-5h14V307h13v-5h14V281h12v-5h12V298h10v-5h10V271h13v-5h13V302h11v-5h11V268h8v-5h8V280h5v-5h5V291h8v-5h9V304h8v-5h8V282h10v-5h10V279h12v-5h13V273h6v-5h6V262h14v-5h15V306h14v-5h14V261h16v-5h17V308h16v-5h16V266h15v-5h15V296h5v-5h6V292h12v-5h13V286h6v-5h6V300h6v-5h7V266h16v-5h17V300h9v-5h10V328Z"/><path opacity=".46" fill="url(#office)" d="M-6 328V337h16v-5h16V356h14v-5h14V323h5v-5h6V337h6v-5h7V345h14v-5h15V346h14v-5h15V314h6v-5h6V317h11v-5h12V297h9v-5h10V298h7v-5h7V296h11v-5h11V301h10v-5h11V333h7v-5h8V331h13v-5h14V281h16v-5h16V305h7v-5h8V312h5v-5h6V306h14v-5h15V308h12v-5h12V281h5v-5h6V300h9v-5h9V270h8v-5h8V300h13v-5h14V307h13v-5h14V281h12v-5h12V298h10v-5h10V271h13v-5h13V302h11v-5h11V268h8v-5h8V280h5v-5h5V291h8v-5h9V304h8v-5h8V282h10v-5h10V279h12v-5h13V273h6v-5h6V262h14v-5h15V306h14v-5h14V261h16v-5h17V308h16v-5h16V266h15v-5h15V296h5v-5h6V292h12v-5h13V286h6v-5h6V300h6v-5h7V266h16v-5h17V300h9v-5h10V328Z"/><path fill="#343250" d="M0 329h960v41H0z"/>
+ <g class="train" style="animation-delay:-12.35s">
+<g transform="translate(420 267)"><use xlink:href="#car" x="0"/><use xlink:href="#car" x="128"/><use xlink:href="#car" x="256"/><use xlink:href="#car" x="384"/><path d="M507 4q10 3 11 19h-11" fill="#ded6db"/><circle cx="516" cy="20" r="2" fill="#fff"/></g></g>
+ <path fill="#343250" d="M0 300h960v7H0zM0 320h960v13H0z"/><rect y="304" width="960" height="19" fill="url(#rail)"/>
+ <path d="M382 188Q686 254 991 193M382 193Q686 259 991 198" fill="none" stroke="#343250" stroke-width="1.2"/>
+ <path stroke="#343250" stroke-width="4" d="M462 192v110m-16-92h37m361-10v100m-17-87h37"/>
+ <path fill="#343250" d="M960 0H711l87 13 49 18-51 9-24 13 52-11 38-1 48 29 50 42z"/>
+ <path stroke="#343250" stroke-width="4" fill="none" d="M949 87l-53-5-35 15m30-13-22-12m-48-50-53 4-28 15"/>
+<use xlink:href="#bloom" transform="translate(873 69) scale(0.95)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(862 33) scale(1.2)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(886 22) scale(1.2)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(819 30) scale(1.2)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(931 80) scale(0.65)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(931 49) scale(0.65)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(914 44) scale(0.65)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(913 36) scale(0.45)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(904 69) scale(0.65)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(852 22) scale(1.2)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(734 -4) scale(0.45)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(845 29) scale(0.45)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(841 55) scale(0.95)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(755 -1) scale(0.65)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(868 39) scale(1.2)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(965 43) scale(0.95)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(737 33) scale(0.45)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(974 60) scale(0.45)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(925 35) scale(0.95)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(890 25) scale(0.45)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(920 63) scale(0.65)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(936 47) scale(0.95)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(813 29) scale(0.45)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(888 22) scale(0.45)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(799 61) scale(0.45)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(772 17) scale(0.65)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(731 8) scale(0.95)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(939 50) scale(0.45)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(905 78) scale(0.45)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(892 25) scale(0.95)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(813 14) scale(0.65)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(812 14) scale(0.65)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(855 64) scale(0.65)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(837 31) scale(1.2)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(944 51) scale(1.2)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(838 24) scale(0.65)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(758 36) scale(1.2)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(924 50) scale(0.65)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(852 30) scale(1.2)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(917 31) scale(0.95)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(750 33) scale(0.45)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(769 11) scale(0.45)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(869 17) scale(0.45)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(892 26) scale(0.95)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(909 75) scale(0.45)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(898 37) scale(0.45)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(867 38) scale(1.2)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(827 27) scale(1.2)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(949 78) scale(0.65)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(913 33) scale(0.45)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(879 40) scale(1.2)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(835 15) scale(1.2)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(783 60) scale(1.2)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(738 8) scale(0.95)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(886 24) scale(0.65)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(908 39) scale(0.65)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(920 78) scale(1.2)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(776 1) scale(1.2)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(780 23) scale(1.2)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(942 39) scale(0.65)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(964 85) scale(1.2)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(851 25) scale(1.2)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(896 46) scale(0.65)" opacity="0.55"/>
+<use xlink:href="#bloom" transform="translate(803 12) scale(0.65)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(740 31) scale(0.45)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(844 25) scale(1.2)" opacity="0.8"/>
+<use xlink:href="#bloom" transform="translate(783 14) scale(0.65)" opacity="1"/>
+<use xlink:href="#bloom" transform="translate(806 7) scale(1.2)" opacity="1"/>
+<g transform="translate(680 126)"><g class="fall" style="animation-delay:-0.00s"><use xlink:href="#petal" transform="rotate(0) scale(.7)"/></g></g>
+<g transform="translate(802 188)"><g class="fall" style="animation-delay:-0.63s"><use xlink:href="#petal" transform="rotate(73) scale(.7)"/></g></g>
+<g transform="translate(907 24)"><g class="fall" style="animation-delay:-1.26s"><use xlink:href="#petal" transform="rotate(146) scale(.7)"/></g></g>
+<g transform="translate(808 23)"><g class="fall" style="animation-delay:-1.89s"><use xlink:href="#petal" transform="rotate(219) scale(.7)"/></g></g>
+<g transform="translate(831 192)"><g class="fall" style="animation-delay:-2.52s"><use xlink:href="#petal" transform="rotate(292) scale(.7)"/></g></g>
+<g transform="translate(800 192)"><g class="fall" style="animation-delay:-3.15s"><use xlink:href="#petal" transform="rotate(365) scale(.7)"/></g></g>
+<g transform="translate(948 16)"><g class="fall" style="animation-delay:-3.78s"><use xlink:href="#petal" transform="rotate(438) scale(.7)"/></g></g>
+<g transform="translate(797 35)"><g class="fall" style="animation-delay:-4.41s"><use xlink:href="#petal" transform="rotate(511) scale(.7)"/></g></g>
+<g transform="translate(942 186)"><g class="fall" style="animation-delay:-5.04s"><use xlink:href="#petal" transform="rotate(584) scale(.7)"/></g></g>
+<g transform="translate(677 61)"><g class="fall" style="animation-delay:-5.67s"><use xlink:href="#petal" transform="rotate(657) scale(.7)"/></g></g>
+<g transform="translate(634 86)"><g class="fall" style="animation-delay:-6.30s"><use xlink:href="#petal" transform="rotate(730) scale(.7)"/></g></g>
+<g transform="translate(849 142)"><g class="fall" style="animation-delay:-6.93s"><use xlink:href="#petal" transform="rotate(803) scale(.7)"/></g></g>
+<g transform="translate(825 168)"><g class="fall" style="animation-delay:-7.56s"><use xlink:href="#petal" transform="rotate(876) scale(.7)"/></g></g>
+<g transform="translate(827 130)"><g class="fall" style="animation-delay:-8.19s"><use xlink:href="#petal" transform="rotate(949) scale(.7)"/></g></g>
+<g transform="translate(893 141)"><g class="fall" style="animation-delay:-8.82s"><use xlink:href="#petal" transform="rotate(1022) scale(.7)"/></g></g>
+<g transform="translate(897 112)"><g class="fall" style="animation-delay:-9.45s"><use xlink:href="#petal" transform="rotate(1095) scale(.7)"/></g></g></g></g><text x="36" y="48" fill="#202346" font-size="22" font-weight="700" letter-spacing="2">100pangci</text>
+<text x="205" y="48" fill="#952f55" font-size="16" font-weight="bold">開発者のノート</text>
+<text x="31" y="130" fill="#202346" font-size="64" font-family="Georgia, serif" font-weight="bold" letter-spacing="-2">Systems first.</text>
+<text x="36" y="171" fill="#952f55" font-size="20" font-weight="bold">仕組みを、考える。</text>
+<text x="36" y="203" fill="#202346" font-size="19" font-weight="600">Architecture before execution.</text>
+<text x="250" y="578" fill="#ffcfdf" font-size="15" text-anchor="middle" letter-spacing="1">OPEN SOURCE   /   SELF-HOSTED   /   AI-ASSISTED</text>
+</svg>

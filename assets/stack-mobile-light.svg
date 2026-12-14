@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="775" viewBox="0 0 480 775" font-family="system-ui, sans-serif" role="img">
+<title>道具箱   /   TECHNOLOGY MATRIX</title>
+<rect x="1" y="1" width="478" height="773" rx="16" stroke="#e5d7cf" fill="#fff9f3"/>
+<text x="22" y="39" font-size="20" fill="#993855" font-weight="700">道具箱   /   TECHNOLOGY MATRIX</text>
+<rect x="14" y="58" width="452" height="104" rx="10" fill="#fffdf9" stroke="#e5d7cf"/><text x="29" y="87" font-size="20" fill="#475d91" font-weight="700">Systems</text>
+<text x="29" y="116" font-size="19" fill="#33394d" font-weight="400">Linux / Fedora / systemd / SELinux</text>
+<text x="29" y="143" font-size="19" fill="#33394d" font-weight="400">Podman / XFS</text>
+<rect x="14" y="172" width="452" height="131" rx="10" fill="#fffdf9" stroke="#e5d7cf"/><text x="29" y="201" font-size="20" fill="#993855" font-weight="700">Languages</text>
+<text x="29" y="230" font-size="19" fill="#33394d" font-weight="400">Rust / Kotlin / Python / Go</text>
+<text x="29" y="257" font-size="19" fill="#33394d" font-weight="400">Java / C / C++ / C# / JavaScript / TypeScript</text>
+<text x="29" y="284" font-size="19" fill="#33394d" font-weight="400">Shell / PowerShell / Lua / Batch</text>
+<rect x="14" y="313" width="452" height="104" rx="10" fill="#fffdf9" stroke="#e5d7cf"/><text x="29" y="342" font-size="20" fill="#475d91" font-weight="700">Applications</text>
+<text x="29" y="371" font-size="19" fill="#33394d" font-weight="400">Android / KMP / Tauri / Vue / Web</text>
+<text x="29" y="398" font-size="19" fill="#33394d" font-weight="400">HTML / CSS</text>
+<rect x="14" y="427" width="452" height="104" rx="10" fill="#fffdf9" stroke="#e5d7cf"/><text x="29" y="456" font-size="20" fill="#993855" font-weight="700">Networking</text>
+<text x="29" y="485" font-size="19" fill="#33394d" font-weight="400">TCP/IP / OpenWrt / ZeroTier</text>
+<text x="29" y="512" font-size="19" fill="#33394d" font-weight="400">Overlay networks</text>
+<rect x="14" y="541" width="452" height="104" rx="10" fill="#fffdf9" stroke="#e5d7cf"/><text x="29" y="570" font-size="20" fill="#475d91" font-weight="700">Delivery</text>
+<text x="29" y="599" font-size="19" fill="#33394d" font-weight="400">Git / GitHub Actions / OCI containers</text>
+<text x="29" y="626" font-size="19" fill="#33394d" font-weight="400">CLI / Automation</text>
+<rect x="14" y="655" width="452" height="104" rx="10" fill="#fffdf9" stroke="#e5d7cf"/><text x="29" y="684" font-size="20" fill="#993855" font-weight="700">AI workflow</text>
+<text x="29" y="713" font-size="19" fill="#33394d" font-weight="400">Reasoning models / Coding agents</text>
+<text x="29" y="740" font-size="19" fill="#33394d" font-weight="400">Review / Validation</text>
+</svg>
